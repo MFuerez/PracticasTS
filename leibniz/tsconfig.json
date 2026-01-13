@@ -1,0 +1,31 @@
+{
+  "compilerOptions": {
+    /* Lenguaje y Entorno */
+    "target": "es6",                       /* Permite usar Array.from y genera JS compatible con navegadores modernos */
+    "lib": ["es6", "dom"],                /* Incluye las definiciones de funciones de 2015 y del navegador */
+    "module": "nodenext",                 /* Especifica la generación de código de módulos */
+    "moduleDetection": "force",
+    "jsx": "react-jsx",
+
+    /* Salida de Archivos */
+    "sourceMap": true,                     /* Crea archivos .map para depurar el código */
+    "declaration": true,                   /* Genera archivos .d.ts */
+    "declarationMap": true,                /* Crea mapas para los archivos .d.ts */
+
+    /* Restricciones de Interoperabilidad */
+    "esModuleInterop": true,               /* Facilita la importación de módulos CommonJS */
+    "forceConsistentCasingInFileNames": true,
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+
+    /* Verificación de Tipos Estricta */
+    "strict": true,                        /* Habilita todas las comprobaciones estrictas */
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "noUncheckedSideEffectImports": true,
+
+    /* Otras Opciones */
+    "skipLibCheck": true,                  /* Omite la comprobación de tipos de archivos de declaración (.d.ts) */
+    "types": []                            /* Lista de nombres de archivos de tipos para incluir */
+  }
+}

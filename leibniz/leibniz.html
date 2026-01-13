@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Aproximación de Pi - Leibniz</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; }
+        input { padding: 8px; margin-right: 10px; }
+        button { padding: 8px 15px; cursor: pointer; }
+        #resultado { margin-top: 20px; font-weight: bold; font-size: 1.2em; }
+    </style>
+</head>
+<body>
+    <h2>Calculadora de Pi (Serie de Leibniz)</h2>
+    <p>Introduce el número de iteraciones (cuanto más alto, más preciso):</p>
+    
+    <input type="number" id="iteraciones" value="10000">
+    <button id="btnCalcular">Calcular Pi</button>
+
+    <div id="resultado">Resultado: -</div>
+
+    <script src="leibniz.js"></script>
+</body>
+</html>
