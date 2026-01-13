@@ -1,24 +1,22 @@
-// Obtenemos los elementos del DOM
-const inputIteraciones = document.getElementById('iteraciones') as HTMLInputElement;
-const botonCalcular = document.getElementById('btnCalcular') as HTMLButtonElement;
-const divResultado = document.getElementById('resultado') as HTMLDivElement;
+const calcularPi = (): void => {
+    const input = document.getElementById('iteraciones') as HTMLInputElement;
+    const resultadoTexto = document.getElementById('resultado') as HTMLElement;
+    
+    if (input && resultadoTexto) {
+        const n = parseInt(input.value);
+        let piOverFour = 0;
 
-// Función que realiza el cálculo
-const calcularLeibniz = () => {
-    const n = parseInt(inputIteraciones.value);
-    let suma: number = 0;
-
-    for (let i = 0; i < n; i++) {
-        // Fórmula: (-1)^i / (2i + 1)
-        let numerador = Math.pow(-1, i);
-        let denominador = 2 * i + 1;
-        suma += numerador / denominador;
+        for (let i = 0; i < n; i++) {
+            let denominador = 2 * i + 1;
+            if (i % 2 === 0) {
+                piOverFour += 1 / denominador;
+            } else {
+                piOverFour -= 1 / denominador;
+            }
+        }
+        const pi = piOverFour * 4;
+        resultadoTexto.innerText = `Aproximación de Pi: ${pi}`;
     }
-
-    // Como la serie da pi/4, multiplicamos por 4
-    const piAproximado = suma * 4;
-    divResultado.innerText = `Resultado con ${n} iteraciones: ${piAproximado}`;
 };
 
-// Asignamos el evento al botón
-botonCalcular.addEventListener('click', calcularLeibniz);
+document.getElementById('btnCalcular')?.addEventListener('click', calcularPi);
